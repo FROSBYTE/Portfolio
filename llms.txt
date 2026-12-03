@@ -1,0 +1,56 @@
+# Arjun M – Unity Game Developer
+
+> Arjun M is a Unity game developer based in Kerala, India. He builds original mobile and PC games, Unity Asset Store editor tools, Chrome extensions and SaaS apps, publishing under the name FROSBYTE. Open to freelance work and collaborations.
+
+Arjun started making games as a child on his dad's old laptop. Today he works mainly in Unity and C#, shipping games on Google Play and itch.io and developer-friendly tools on the Unity Asset Store. He has also built tech demos for multiplayer networking (Photon Fusion), Firebase, ElevenLabs text-to-speech and augmented reality (Vuforia, AR Foundation).
+
+## About
+
+- [Portfolio](https://portfolio.frosbytedev.com/): Main page with all projects, an About section and contact links
+- [CV (PDF)](https://portfolio.frosbytedev.com/ARJUN_M_2026_CV.pdf): Résumé with experience, skills and education
+- [LinkedIn](https://www.linkedin.com/in/arjun-m-226b9624b/): Professional profile
+- [GitHub](https://github.com/FROSBYTE): Source code and demo projects
+- [itch.io](https://frosbyte.itch.io/): Playable games and demos
+- [Google Play developer page](https://play.google.com/store/apps/dev?id=6062189599073712115): Published mobile games
+- [Unity Asset Store publisher page](https://assetstore.unity.com/publishers/113578): Published Unity editor tools
+
+## Games
+
+- [Sort That Store](https://frosbyte.itch.io/sort-that-store): Timed 3D supermarket simulation. Throw items onto the matching shelves before the clock runs out, then buy upgrades at the arcade machine. Supports keyboard, mouse and gamepad.
+- [Pixel Journeys](https://frosbyte.itch.io/pixel-journeys): 2D side-scrolling pixel art adventure platformer
+- [Spacefire](https://knightmare-gamesin.itch.io/spacefire): Top-down space shooter about destroying an alien mothership to save Earth
+- [Zag Zig](https://frosbyte.itch.io/zag-zig): One-tap casual game where you zigzag a ball along a crumbling road
+- [BloodMoon Hollow](https://frosbyte.itch.io/bloodmoon-hollow): 2D adventure with jump and dash, obstacle courses and slime enemies
+- [Two Brothers](https://knightmare-gamesin.itch.io/thomas-was-alone): Co-op 2D puzzle platformer where you control two brothers with different abilities
+- [Twisty Turns](https://play.google.com/store/apps/details?id=com.FrosbyteArena.TwistyTurns): Hyper-casual Android arcade game with sharp corners, obstacles and a global leaderboard
+- [Dash Loop](https://play.google.com/store/apps/details?id=com.FrosbyteArena.Dashloop): Fast-paced Android reflex game where you tap to dodge squares, with leaderboards
+- [Orb Rush](https://play.google.com/store/apps/details?id=com.FrosbyteArena.OrbRush): Android endless runner where difficulty rises as you play
+- [Neon Rider](https://frosbyte.itch.io/rider): 2D neon racing and stunt game
+
+## Apps and websites
+
+- [Calma: Breathcoach](https://calmabreathcoach.frosbytedev.com/): Guided breathing sessions with nature environments for anxiety, sleep and focus
+- [Screen Motion](https://screenmotion.frosbytedev.com): SaaS tool that makes cinematic 3D product motion and promo videos with no timeline editing
+- [PixelArtGen](https://pixelartgen.com): Generates pixel art and animated sprite sheets for game developers and artists
+
+## Chrome extensions
+
+- [Polishr](https://chromewebstore.google.com/detail/lnmjaajckjejhgghjjibpgcidkomihja): One-click grammar fixing, prompt optimization and text shortening for AI chatbots
+- [Focus Feline](https://chromewebstore.google.com/detail/acdablmljedfmfjhjchemjigakekepfh): Shows a cat companion when you're idle, to bring you back from distractions
+
+## Unity Asset Store tools
+
+- [Project Pilot](https://assetstore.unity.com/packages/slug/322423): Finds duplicate, unused and large assets in a Unity project
+- [Inspectify](https://assetstore.unity.com/packages/tools/utilities/inspectify-custom-inspector-319859): Custom Inspector with configurable views, filters and tools
+- [Scene Flow](https://assetstore.unity.com/packages/tools/utilities/sceneflow-build-switch-toolkit-317178): Toolbar dropdown for switching scenes in one click
+
+## Tech demos
+
+- [Photon Fusion SDK Demo](https://github.com/FROSBYTE/Photon-Fusion-Playground): Authoritative multiplayer with tick-based interpolation, RPCs and matchmaking ([play](https://frosbyte.itch.io/photon-fusion-demo-playground))
+- [Firebase Demo](https://github.com/FROSBYTE/Firebase-Demo): Unity integration of Firebase Auth, Cloud Messaging, Firestore and Realtime Database ([play](https://frosbyte.itch.io/firebase-demo))
+- [ElevenLabs Demo](https://github.com/FROSBYTE/ElevenLabs_Demo): Unity text-to-speech app using the ElevenLabs API ([play](https://frosbyte.itch.io/elevenlabs-demo))
+- [Learn AR](https://frosbyte.itch.io/learn-ar): Android AR app showing use cases with Vuforia and AR Foundation
+
+## Optional
+
+- [Instagram](https://www.instagram.com/frosbyte_studio/): Studio updates and devlogs
