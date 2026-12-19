@@ -2,6 +2,13 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
+    <script>
+        // Send visitors of the old GitHub Pages address to the custom domain.
+        if (location.hostname === 'frosbyte.github.io') {
+            var path = location.pathname.replace(/^\/Portfolio\/?/i, '/');
+            location.replace('https://portfolio.frosbytedev.com' + path + location.search + location.hash);
+        }
+    </script>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Arjun M – Unity Game Developer | Portfolio</title>
     <meta name="description" content="Arjun M is a Unity game developer from Kerala, India, building original mobile and PC games, Unity Asset Store editor tools, Chrome extensions and SaaS apps.">
